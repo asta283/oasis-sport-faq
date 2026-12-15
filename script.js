@@ -1,6 +1,6 @@
 'use strict';
-// Hier später den Freigabelink des Microsoft-Forms-Schulformulars eintragen.
-const TICKET_URL = '';
+// Freigabelink des Microsoft-Forms-Schulformulars.
+const TICKET_URL = 'https://forms.cloud.microsoft/e/yG60ikHaRD';
 const search = document.querySelector('#search');
 const clear = document.querySelector('#clear');
 const filters = [...document.querySelectorAll('.filter')];
